@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="13">
+<mxfile host="app.diagrams.net" pages="14">
   <diagram name="Design overview" id="HYnQSuLmimXBcVoQBz_I">
     <mxGraphModel dx="7542" dy="4868" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="1" shadow="0">
       <root>
@@ -3046,7 +3046,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="oBSi41oZUicZ_tY0bIRL" name="Supercharged Sphinx">
-    <mxGraphModel dx="627" dy="1527" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -5305,6 +5305,230 @@
         </mxCell>
         <mxCell id="eveYWJPmof27F7O25Prv-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=11;" value="(Omni-directional)" vertex="1">
           <mxGeometry height="14.78" width="100.02" x="185" y="1321.8" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="iZgiKpcu7StW0M8jZ95s" name="HALO WBS">
+    <mxGraphModel dx="2854" dy="1465" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=14;" value="&lt;b&gt;1 HALO Vehicle&lt;/b&gt;&lt;br&gt;(component-wise WBS v0.1)" vertex="1">
+          <mxGeometry height="60" width="260" x="765" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;" value="&lt;b&gt;1.1&lt;/b&gt;&lt;br&gt;Structures" vertex="1">
+          <mxGeometry height="50" width="230" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-3" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="dwdZQMEELzM_nPbqF_wH-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.1.1 Airframe / superstructure&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Aluminum bolt-together framing rails x4 (8809T115)&lt;br&gt;&amp;bull; Fuel truss x4 (Component1 + Component2 each)&lt;br&gt;&amp;bull; Oxidizer truss x4 (Component1 + Component2 each)&lt;br&gt;&amp;bull; L-brackets x16 w/ bolt-together fittings (8681N12)&lt;br&gt;&amp;bull; Bracket-to-bar / bracket-to-plate bolts, locknuts, hex screws&lt;/font&gt;" vertex="1">
+          <mxGeometry height="166" width="200" x="30" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-5" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.1.2 Structural plates &amp; decks&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; RCS top plate assembly&lt;br&gt;&amp;bull; RCS base plate assembly&lt;br&gt;&amp;bull; Thrust / TVC base plate&lt;br&gt;&amp;bull; Spacers, Grade 8 screws, flange locknuts&lt;/font&gt;" vertex="1">
+          <mxGeometry height="106" width="200" x="30" y="384" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-7" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.1.3 Electronics enclosures &amp; component mounts&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Avionics enclosure (vibration isolation, EMI/heat shielding)&lt;br&gt;&amp;bull; Component mounts (COPV, valves, sensors, battery)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="94" width="200" x="30" y="508" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-9" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.1.4 Landing legs&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Struts&lt;br&gt;&amp;bull; Damping / shock absorbers&lt;br&gt;&amp;bull; Leg mounts &amp; hinges&lt;br&gt;&amp;bull; Foot pads&lt;/font&gt;" vertex="1">
+          <mxGeometry height="79" width="200" x="30" y="620" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-11" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;" value="&lt;b&gt;1.2&lt;/b&gt;&lt;br&gt;Propellant tanks" vertex="1">
+          <mxGeometry height="50" width="230" x="260" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-13" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="dwdZQMEELzM_nPbqF_wH-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.2.1 Fuel tank&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Fuel tank shell, 6061 Al&lt;br&gt;&amp;bull; Top fuel bulkhead subassy&lt;br&gt;&amp;bull; Bottom fuel bulkhead subassy&lt;br&gt;&amp;bull; Bulkhead fasteners (91251A018) x48&lt;br&gt;&amp;bull; Fuel insulating sleeve&lt;/font&gt;" vertex="1">
+          <mxGeometry height="91" width="200" x="290" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-15" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.2.2 Oxidizer tank (N2O)&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Ox tank shell, 6061 Al&lt;br&gt;&amp;bull; Top ox bulkhead subassy&lt;br&gt;&amp;bull; Bottom ox bulkhead subassy&lt;br&gt;&amp;bull; Bulkhead fasteners (91251A018) x48&lt;br&gt;&amp;bull; Ox insulating sleeve&lt;/font&gt;" vertex="1">
+          <mxGeometry height="91" width="200" x="290" y="309" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-17" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.2.3 Tank pistons&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Piston + seals (per sketch, TBD)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="43" width="200" x="290" y="418" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-19" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.2.4 Tank mounts&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Tank-to-truss mounts / rings&lt;/font&gt;" vertex="1">
+          <mxGeometry height="43" width="200" x="290" y="479" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-21" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;" value="&lt;b&gt;1.3&lt;/b&gt;&lt;br&gt;Fluid systems" vertex="1">
+          <mxGeometry height="50" width="230" x="520" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-23" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="dwdZQMEELzM_nPbqF_wH-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.3.1 Pressurant system (N2)&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; COPVs x3 (HP N2 reservoir, 4500 psi MEOP)&lt;br&gt;&amp;bull; N2 high-pressure line&lt;br&gt;&amp;bull; Pressure regulator (4500 to 1000 psi)&lt;br&gt;&amp;bull; LP accumulator (100 psi)&lt;br&gt;&amp;bull; Clark Cooper EH40 solenoid valves&lt;br&gt;&amp;bull; HP vent solenoid&lt;br&gt;&amp;bull; Check valves, filter, crosses, tees, couplers, elbows&lt;br&gt;&amp;bull; Swagelok relief / KPF fittings&lt;br&gt;&amp;bull; Pressure transmitter (3196K132)&lt;br&gt;&amp;bull; HP fill quick disconnect&lt;/font&gt;" vertex="1">
+          <mxGeometry height="202" width="200" x="550" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-25" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.3.2 Fuel feed, vent &amp; drain&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Fuel top main (air-actuated ball valve, filter, check valve)&lt;br&gt;&amp;bull; Fuel top vent (Parker vent valve, pressure transmitter)&lt;br&gt;&amp;bull; Fuel drain (venturi, burst disk, K-type thermocouple, wye)&lt;br&gt;&amp;bull; Fuel fill QD (1/2 in NPT)&lt;br&gt;&amp;bull; Feed line to engine (1/2 in NPT)&lt;br&gt;&amp;bull; Line insulation&lt;/font&gt;" vertex="1">
+          <mxGeometry height="154" width="200" x="550" y="420" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-27" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.3.3 Oxidizer feed, vent &amp; drain&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Ox top main (air-actuated ball valve, filter, check valve)&lt;br&gt;&amp;bull; Ox top vent (vent valve, pressure transmitter)&lt;br&gt;&amp;bull; Ox drain (venturi, burst disk, Y-strainer, on/off valves, thermocouples)&lt;br&gt;&amp;bull; N2O fill QD (1/2 in NPT)&lt;br&gt;&amp;bull; Feed line to engine (3/4 in NPT)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="154" width="200" x="550" y="592" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-29" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;" value="&lt;b&gt;1.4&lt;/b&gt;&lt;br&gt;Propulsion (engine)" vertex="1">
+          <mxGeometry height="50" width="230" x="780" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-31" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="dwdZQMEELzM_nPbqF_wH-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.4.1 Injector&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Pintle (holes, slots, Cd)&lt;br&gt;&amp;bull; Film-cooling circuit&lt;br&gt;&amp;bull; Annulus&lt;br&gt;&amp;bull; Injector manifold&lt;/font&gt;" vertex="1">
+          <mxGeometry height="79" width="200" x="810" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-33" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.4.2 Thrust chamber &amp; nozzle&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Regen-cooled chamber (channels, wall thickness)&lt;br&gt;&amp;bull; Nozzle / throat (3-part geometry)&lt;br&gt;&amp;bull; Chamber material (copper / Inconel / steel / Al TBD)&lt;br&gt;&amp;bull; Seals (copper crush, O-rings)&lt;br&gt;&amp;bull; Engine body (CAD: 2.3full)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="200" x="810" y="297" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-35" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.4.3 Ignition system&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Igniter&lt;br&gt;&amp;bull; Ignition driver / sequencing interface&lt;/font&gt;" vertex="1">
+          <mxGeometry height="67" width="200" x="810" y="445" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-37" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;" value="&lt;b&gt;1.5&lt;/b&gt;&lt;br&gt;Flight control actuation" vertex="1">
+          <mxGeometry height="50" width="230" x="1040" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-39" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="dwdZQMEELzM_nPbqF_wH-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.5.1 Thrust vector control (TVC)&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; TVC3 gimbal assembly&lt;br&gt;&amp;bull; TVC linear actuators x2&lt;br&gt;&amp;bull; TVC mounting bands x2&lt;br&gt;&amp;bull; TVC manifold + flared fittings&lt;br&gt;&amp;bull; Spacers&lt;/font&gt;" vertex="1">
+          <mxGeometry height="106" width="200" x="1070" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-41" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-42" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.5.2 Throttle&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Throttle valve + main motor / ESC&lt;br&gt;&amp;bull; Electronic pressure regulator (EPR) valve&lt;br&gt;&amp;bull; Stepper / linear actuator&lt;/font&gt;" vertex="1">
+          <mxGeometry height="79" width="200" x="1070" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-43" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-44" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.5.3 Roll control system (RCS)&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; RCS assembly (thruster ring)&lt;br&gt;&amp;bull; RCS pneumatic solenoids, one per thruster&lt;br&gt;&amp;bull; Air directional control valves x9 (6124K291)&lt;br&gt;&amp;bull; Universal air actuators for ball valves (AABV)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="200" x="1070" y="421" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-45" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-46" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;" value="&lt;b&gt;1.6&lt;/b&gt;&lt;br&gt;Avionics" vertex="1">
+          <mxGeometry height="50" width="230" x="1300" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-47" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="dwdZQMEELzM_nPbqF_wH-46">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.6.1 Primary flight computer (PFC)&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; STM32H7 MCU board&lt;br&gt;&amp;bull; VectorNav IMU / AHRS&lt;br&gt;&amp;bull; Barometer&lt;br&gt;&amp;bull; RTK GNSS module&lt;br&gt;&amp;bull; CM5 Raspberry Pi co-processor&lt;br&gt;&amp;bull; FPGA (TBD)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="118" width="200" x="1330" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-49" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-48">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.6.2 Engine control &amp; drivers&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Engine control unit (ECU)&lt;br&gt;&amp;bull; Electronic throttle controller (ETC)&lt;br&gt;&amp;bull; EPR board&lt;br&gt;&amp;bull; Linear actuator driver (LAD)&lt;br&gt;&amp;bull; H-bridges (RCS motors), MOSFET gate drivers&lt;br&gt;&amp;bull; Valve / servo drivers&lt;/font&gt;" vertex="1">
+          <mxGeometry height="142" width="200" x="1330" y="336" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-51" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-50">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.6.3 Data acquisition &amp; sensors&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; DAQ board (STM32F4, SPI CS breakout)&lt;br&gt;&amp;bull; Pressure transducers&lt;br&gt;&amp;bull; Thermocouples + thermocouple amps&lt;br&gt;&amp;bull; Downward LiDAR (landing)&lt;br&gt;&amp;bull; Load cell (static fire)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="118" width="200" x="1330" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-53" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-52">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-54" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.6.4 Communications&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Communication control module (CCM)&lt;br&gt;&amp;bull; LoRa transceiver&lt;br&gt;&amp;bull; RTK correction link&lt;br&gt;&amp;bull; GNSS patch + whip antennas&lt;br&gt;&amp;bull; SD card logger&lt;/font&gt;" vertex="1">
+          <mxGeometry height="91" width="200" x="1330" y="632" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-55" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-54">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.6.5 Power&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Power distribution unit (PDU)&lt;br&gt;&amp;bull; Battery (11.1 V LiPo) + BMS&lt;br&gt;&amp;bull; Regulators: 24 V prop, 12 V CAN, 5 V, 3.3 V&lt;/font&gt;" vertex="1">
+          <mxGeometry height="79" width="200" x="1330" y="741" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-57" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-56">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.6.6 Harness &amp; data bus&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; CAN FD bus + transceivers&lt;br&gt;&amp;bull; Wiring harness, DB9 / connectors&lt;br&gt;&amp;bull; EMI shielding&lt;/font&gt;" vertex="1">
+          <mxGeometry height="67" width="200" x="1330" y="838" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-59" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-58">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.6.7 Flight software&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Zephyr RTOS + board support / drivers&lt;br&gt;&amp;bull; State estimation &amp; navigation&lt;br&gt;&amp;bull; Guidance &amp; control (TVC, throttle, RCS)&lt;br&gt;&amp;bull; Mission / landing sequencing&lt;br&gt;&amp;bull; Fault detection &amp; safety controller&lt;br&gt;&amp;bull; Telemetry &amp; logging&lt;/font&gt;" vertex="1">
+          <mxGeometry height="139" width="200" x="1330" y="923" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-61" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-60">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontSize=12;" value="&lt;b&gt;1.7&lt;/b&gt;&lt;br&gt;Ground support equipment (GSE)" vertex="1">
+          <mxGeometry height="50" width="230" x="1560" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-63" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="dwdZQMEELzM_nPbqF_wH-62">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-64" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.7.1 Ground station&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Command &amp; control software&lt;br&gt;&amp;bull; Telemetry receiver (LoRa)&lt;br&gt;&amp;bull; Directional antenna&lt;br&gt;&amp;bull; RTK base station&lt;br&gt;&amp;bull; Laptop / phone UI&lt;/font&gt;" vertex="1">
+          <mxGeometry height="91" width="200" x="1590" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-65" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-64">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-66" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.7.2 Fill &amp; pressurization system&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; HP N2 / He bottles&lt;br&gt;&amp;bull; N2O supply bottle&lt;br&gt;&amp;bull; Fuel fill source&lt;br&gt;&amp;bull; Fill umbilicals + quick disconnects&lt;br&gt;&amp;bull; Servo fill valves&lt;br&gt;&amp;bull; GSE controller (PCA9685, ESP-NOW sensor logger)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="142" width="200" x="1590" y="309" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-67" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-66">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-68" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;align=left;spacingLeft=6;verticalAlign=top;fontSize=11;" value="&lt;b&gt;1.7.3 Test &amp; launch stand&lt;/b&gt;&lt;font style=&quot;font-size:9px&quot;&gt;&lt;br&gt;&amp;bull; Static-fire stand&lt;br&gt;&amp;bull; Load cell mount&lt;br&gt;&amp;bull; Launch pad / landing pad&lt;/font&gt;" vertex="1">
+          <mxGeometry height="67" width="200" x="1590" y="469" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-69" edge="1" parent="1" source="dwdZQMEELzM_nPbqF_wH-62" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=none;exitX=0.06;exitY=1;entryX=0;entryY=0.5;" target="dwdZQMEELzM_nPbqF_wH-68">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-70" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;align=left;" value="Level 1" vertex="1">
+          <mxGeometry height="60" width="140" x="-170" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-71" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;align=left;" value="Level 2" vertex="1">
+          <mxGeometry height="50" width="140" x="-170" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="dwdZQMEELzM_nPbqF_wH-72" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;strokeColor=none;fillColor=none;align=left;verticalAlign=top;" value="Level 3&lt;br&gt;&lt;font style=&quot;font-size:9px&quot;&gt;(bullets = level 4 parts)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50" width="140" x="-170" y="200" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
