@@ -4369,7 +4369,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="It7ZC0n_YWeIQYEr_OAf" name="Telemetry+GSE Box" group="GSE/Telemetry">
-    <mxGraphModel dx="1279" dy="826" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1235" dy="797" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -4545,6 +4545,20 @@
         <mxCell id="motuAXuqgkVxeiXy7_Na-7" connectable="0" parent="motuAXuqgkVxeiXy7_Na-5" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="GND/PWR" vertex="1">
           <mxGeometry relative="1" x="-0.1978" y="-3" as="geometry">
             <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="motuAXuqgkVxeiXy7_Na-8" edge="1" parent="1" source="uOjVOGbHXoTQcbRcqvHg-1" style="html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeColor=light-dark(#121212,#FFFFFF);endArrow=none;endFill=0;jumpStyle=arc;edgeStyle=orthogonalEdgeStyle;jumpSize=12;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="32BTEzJFfbT-8SL3GD9g-1" value="">
+          <mxGeometry relative="1" width="100" x="0.2331" as="geometry">
+            <Array as="points">
+              <mxPoint x="1510" y="440" />
+            </Array>
+            <mxPoint x="1590" y="440.2" as="sourcePoint" />
+            <mxPoint x="1728" y="586.2" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="motuAXuqgkVxeiXy7_Na-9" connectable="0" parent="motuAXuqgkVxeiXy7_Na-8" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="GND/PWR" vertex="1">
+          <mxGeometry relative="1" x="-0.0861" y="-3" as="geometry">
+            <mxPoint x="-10" y="-3" as="offset" />
           </mxGeometry>
         </mxCell>
       </root>
