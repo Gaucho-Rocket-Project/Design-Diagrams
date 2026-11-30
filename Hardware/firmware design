@@ -4369,7 +4369,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="It7ZC0n_YWeIQYEr_OAf" name="Telemetry+GSE Box" group="GSE/Telemetry">
-    <mxGraphModel dx="1378" dy="889" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1279" dy="826" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -4439,17 +4439,6 @@
         <mxCell id="32BTEzJFfbT-8SL3GD9g-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;direction=south;" value="PDU Housing" vertex="1">
           <mxGeometry height="160" width="130" x="1660" y="360" as="geometry" />
         </mxCell>
-        <mxCell id="32BTEzJFfbT-8SL3GD9g-2" edge="1" parent="1" source="uOjVOGbHXoTQcbRcqvHg-1" style="html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;fillColor=none;endArrow=none;endFill=0;" target="32BTEzJFfbT-8SL3GD9g-1" value="">
-          <mxGeometry relative="1" width="100" x="0.4769" as="geometry">
-            <mxPoint x="1540" y="500" as="sourcePoint" />
-            <mxPoint x="1582" y="570" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="32BTEzJFfbT-8SL3GD9g-3" connectable="0" parent="32BTEzJFfbT-8SL3GD9g-2" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="wires" vertex="1">
-          <mxGeometry relative="1" x="0.4154" y="2" as="geometry">
-            <mxPoint x="-75" y="2" as="offset" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="32BTEzJFfbT-8SL3GD9g-4" edge="1" parent="1" source="uOjVOGbHXoTQcbRcqvHg-1" style="html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;endFill=0;jumpSize=12;" target="xIaEpA68bhsWf-T-X205-5" value="">
           <mxGeometry relative="1" width="100" x="0.7385" as="geometry">
             <Array as="points">
@@ -4462,7 +4451,7 @@
         </mxCell>
         <mxCell id="32BTEzJFfbT-8SL3GD9g-5" connectable="0" parent="32BTEzJFfbT-8SL3GD9g-4" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="wires" vertex="1">
           <mxGeometry relative="1" x="0.7077" y="2" as="geometry">
-            <mxPoint x="23" y="-15" as="offset" />
+            <mxPoint x="-242" y="-225" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="32BTEzJFfbT-8SL3GD9g-6" edge="1" parent="1" source="xIaEpA68bhsWf-T-X205-5" style="html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;jumpStyle=arc;endArrow=none;endFill=0;jumpSize=12;" target="xIaEpA68bhsWf-T-X205-6" value="">
